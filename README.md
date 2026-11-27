@@ -8,7 +8,7 @@
 
 ## Скачать
 
-- [`WarpScan.exe`](WarpScan.exe) — версия 1.0.2, Windows 10/11, 64 бита.
+- **[Скачать WarpScan.exe](https://github.com/drno88/warpscout-fork-gui/raw/main/WarpScan.exe)** — версия 1.0.2, Windows 10/11, 64 бита.
 - Контрольная сумма — в [`SHA256SUMS`](SHA256SUMS). Проверить в PowerShell: `Get-FileHash .\WarpScan.exe` — строка
   должна совпасть.
 - Программа не подписана, поэтому Windows может показать «Windows защитила ваш компьютер». Нажмите «Подробнее» →
